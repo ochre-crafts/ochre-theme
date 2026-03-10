@@ -627,26 +627,401 @@
 
     // ─── Shell / Bash ─────────────────────────────────────────────────────────
     {
-      "name": "Shell variable",
-      "scope": ["variable.other.normal.shell", "variable.other.special.shell"],
+      "name": "Shell — Shebang",
+      "scope": ["comment.line.shebang"],
+      "settings": { "foreground": "#707b84", "fontStyle": "italic" }
+    },
+    {
+      "name": "Shell — Variable",
+      "scope": [
+        "variable.other.normal.shell",
+        "variable.other.special.shell",
+        "variable.other.positional.shell",
+        "variable.other.bracket.shell"
+      ],
       "settings": { "foreground": "#f5f5f5" }
     },
     {
-      "name": "Shell builtin",
+      "name": "Shell — Built-in",
       "scope": ["support.function.builtin.shell"],
+      "settings": { "foreground": "#c2a47b" }
+    },
+    {
+      "name": "Shell — Subshell / command substitution",
+      "scope": [
+        "meta.subshell.shell",
+        "punctuation.definition.subshell.shell"
+      ],
+      "settings": { "foreground": "#737373" }
+    },
+    {
+      "name": "Shell — Heredoc marker",
+      "scope": ["punctuation.definition.string.end.heredoc.shell", "keyword.operator.heredoc.shell"],
+      "settings": { "foreground": "#737373" }
+    },
+    {
+      "name": "Shell — Option flag",
+      "scope": ["string.unquoted.argument.shell", "constant.other.option.shell"],
+      "settings": { "foreground": "#d4d4d4" }
+    },
+
+    // ─── Python ───────────────────────────────────────────────────────────────
+    {
+      "name": "Python — Self / cls",
+      "scope": [
+        "variable.parameter.function.language.special.self.python",
+        "variable.parameter.function.language.special.cls.python"
+      ],
+      "settings": { "foreground": "#c2a47b", "fontStyle": "italic" }
+    },
+    {
+      "name": "Python — Magic method (dunder)",
+      "scope": [
+        "entity.name.function.magic.python",
+        "support.function.magic.python"
+      ],
+      "settings": { "foreground": "#afa193", "fontStyle": "italic" }
+    },
+    {
+      "name": "Python — Built-in type",
+      "scope": ["support.type.python", "support.type.exception.python"],
+      "settings": { "foreground": "#c2a47b" }
+    },
+    {
+      "name": "Python — Built-in function",
+      "scope": ["support.function.builtin.python"],
+      "settings": { "foreground": "#afa193" }
+    },
+    {
+      "name": "Python — Decorator",
+      "scope": [
+        "entity.name.function.decorator.python",
+        "meta.function.decorator.python support.type.python"
+      ],
+      "settings": { "foreground": "#c2a47b" }
+    },
+    {
+      "name": "Python — f-string expression",
+      "scope": [
+        "meta.fstring.python",
+        "punctuation.definition.interpolation.begin.python",
+        "punctuation.definition.interpolation.end.python"
+      ],
+      "settings": { "foreground": "#ad9474" }
+    },
+    {
+      "name": "Python — Format spec",
+      "scope": ["storage.type.format.python", "meta.format.brace.python"],
+      "settings": { "foreground": "#c2a47b" }
+    },
+
+    // ─── TypeScript / JavaScript ──────────────────────────────────────────────
+    {
+      "name": "TS — Enum member",
+      "scope": [
+        "variable.other.enummember.ts",
+        "variable.other.enummember.tsx"
+      ],
+      "settings": { "foreground": "#9f886a" }
+    },
+    {
+      "name": "TS — Type operators (keyof, typeof, infer, satisfies)",
+      "scope": [
+        "keyword.operator.expression.typeof.ts",
+        "keyword.operator.expression.typeof.tsx",
+        "keyword.operator.expression.keyof.ts",
+        "keyword.operator.expression.keyof.tsx",
+        "keyword.operator.expression.infer.ts",
+        "keyword.operator.expression.satisfies.ts",
+        "keyword.operator.expression.satisfies.tsx"
+      ],
+      "settings": { "foreground": "#c2a47b" }
+    },
+    {
+      "name": "TS — readonly / declare / abstract",
+      "scope": [
+        "storage.modifier.ts",
+        "storage.modifier.tsx",
+        "keyword.other.typescript"
+      ],
+      "settings": { "foreground": "#c2a47b" }
+    },
+    {
+      "name": "TS — Namespace / module keyword",
+      "scope": [
+        "keyword.declaration.namespace.ts",
+        "keyword.declaration.module.ts"
+      ],
+      "settings": { "foreground": "#c2a47b" }
+    },
+
+    // ─── Go ───────────────────────────────────────────────────────────────────
+    {
+      "name": "Go — Built-in function",
+      "scope": ["support.function.builtin.go"],
+      "settings": { "foreground": "#afa193" }
+    },
+    {
+      "name": "Go — Printf verb",
+      "scope": ["constant.other.placeholder.go"],
+      "settings": { "foreground": "#c2a47b" }
+    },
+    {
+      "name": "Go — Package / import path",
+      "scope": ["entity.name.package.go", "string.quoted.double.go entity.name.import.go"],
+      "settings": { "foreground": "#c2a47b" }
+    },
+    {
+      "name": "Go — Struct tag",
+      "scope": [
+        "meta.struct-tag.go",
+        "string.quoted.raw.go meta.struct-tag"
+      ],
+      "settings": { "foreground": "#707b84" }
+    },
+    {
+      "name": "Go — Type assertion",
+      "scope": ["meta.type-assertion.go entity.name.type.go"],
+      "settings": { "foreground": "#c2a47b" }
+    },
+
+    // ─── Rust ─────────────────────────────────────────────────────────────────
+    {
+      "name": "Rust — Lifetime",
+      "scope": [
+        "storage.modifier.lifetime.rust",
+        "entity.name.lifetime.rust",
+        "punctuation.definition.lifetime.rust"
+      ],
+      "settings": { "foreground": "#afa193", "fontStyle": "italic" }
+    },
+    {
+      "name": "Rust — Macro invocation",
+      "scope": [
+        "entity.name.function.macro.rust",
+        "support.macro.rust",
+        "meta.macro.rust entity.name.function"
+      ],
+      "settings": { "foreground": "#c2a47b" }
+    },
+    {
+      "name": "Rust — Macro bang !",
+      "scope": ["punctuation.definition.macro.rust"],
+      "settings": { "foreground": "#c2a47b" }
+    },
+    {
+      "name": "Rust — Attribute #[...]",
+      "scope": [
+        "meta.attribute.rust",
+        "meta.attribute.rust entity.name.function.attribute",
+        "meta.attribute.rust meta.path.rust",
+        "punctuation.definition.attribute.rust"
+      ],
+      "settings": { "foreground": "#707b84" }
+    },
+    {
+      "name": "Rust — Primitive types",
+      "scope": [
+        "entity.name.type.numeric.rust",
+        "entity.name.type.primitive.rust",
+        "support.type.primitive.rust"
+      ],
+      "settings": { "foreground": "#c2a47b" }
+    },
+    {
+      "name": "Rust — Self type",
+      "scope": ["entity.name.type.self.rust"],
+      "settings": { "foreground": "#c2a47b" }
+    },
+    {
+      "name": "Rust — Unsafe",
+      "scope": ["storage.modifier.unsafe.rust", "keyword.other.unsafe.rust"],
+      "settings": { "foreground": "#9f886a" }
+    },
+
+    // ─── Elixir ───────────────────────────────────────────────────────────────
+    {
+      "name": "Elixir — Atom",
+      "scope": [
+        "constant.other.symbol.elixir",
+        "constant.other.symbol.hashkey.elixir",
+        "constant.other.atom.elixir"
+      ],
+      "settings": { "foreground": "#9f886a" }
+    },
+    {
+      "name": "Elixir — Module attribute (@doc, @spec…)",
+      "scope": [
+        "variable.other.constant.elixir",
+        "punctuation.definition.variable.elixir"
+      ],
+      "settings": { "foreground": "#afa193" }
+    },
+    {
+      "name": "Elixir — Sigil",
+      "scope": [
+        "punctuation.definition.sigil.elixir",
+        "string.other.sigil.elixir",
+        "keyword.operator.sigil.elixir"
+      ],
+      "settings": { "foreground": "#9f886a" }
+    },
+    {
+      "name": "Elixir — Special variables (__MODULE__ etc.)",
+      "scope": ["variable.language.elixir"],
+      "settings": { "foreground": "#c2a47b", "fontStyle": "italic" }
+    },
+    {
+      "name": "Erlang — Atom",
+      "scope": ["variable.other.atom.erlang", "constant.other.atom.erlang"],
+      "settings": { "foreground": "#9f886a" }
+    },
+
+    // ─── Zig ──────────────────────────────────────────────────────────────────
+    {
+      "name": "Zig — @builtin",
+      "scope": [
+        "support.function.builtin.zig",
+        "variable.language.builtin.zig",
+        "keyword.other.directive.zig"
+      ],
+      "settings": { "foreground": "#c2a47b" }
+    },
+    {
+      "name": "Zig — Primitive types (u8, i32, usize…)",
+      "scope": ["support.type.primitive.zig", "entity.name.type.zig"],
+      "settings": { "foreground": "#c2a47b" }
+    },
+
+    // ─── C / C++ ──────────────────────────────────────────────────────────────
+    {
+      "name": "C/C++ — Preprocessor directive",
+      "scope": [
+        "keyword.control.directive",
+        "keyword.control.import.include",
+        "meta.preprocessor",
+        "meta.preprocessor.include",
+        "keyword.other.directive"
+      ],
+      "settings": { "foreground": "#c2a47b" }
+    },
+    {
+      "name": "C/C++ — Preprocessor macro name",
+      "scope": [
+        "entity.name.function.preprocessor",
+        "entity.name.other.preprocessor.macro"
+      ],
+      "settings": { "foreground": "#afa193" }
+    },
+    {
+      "name": "C/C++ — Include path",
+      "scope": [
+        "string.quoted.other.lt-gt.include",
+        "meta.preprocessor.include string"
+      ],
+      "settings": { "foreground": "#ad9474" }
+    },
+
+    // ─── Java ─────────────────────────────────────────────────────────────────
+    {
+      "name": "Java — Annotation",
+      "scope": [
+        "entity.other.annotation.java",
+        "storage.type.annotation.java",
+        "punctuation.definition.annotation.java"
+      ],
+      "settings": { "foreground": "#c2a47b" }
+    },
+    {
+      "name": "Java — Package / import",
+      "scope": [
+        "storage.modifier.import.java",
+        "storage.modifier.package.java",
+        "variable.language.wildcard.java"
+      ],
+      "settings": { "foreground": "#c2a47b" }
+    },
+
+    // ─── TOML ─────────────────────────────────────────────────────────────────
+    {
+      "name": "TOML — Table / section header",
+      "scope": [
+        "entity.name.section.toml",
+        "punctuation.definition.table.toml",
+        "support.type.property-name.table.toml"
+      ],
+      "settings": { "foreground": "#c2a47b" }
+    },
+    {
+      "name": "TOML — Key",
+      "scope": [
+        "support.type.property-name.toml",
+        "variable.other.key.toml",
+        "keyword.key.toml"
+      ],
+      "settings": { "foreground": "#afa193" }
+    },
+
+    // ─── Dockerfile ───────────────────────────────────────────────────────────
+    {
+      "name": "Dockerfile — Instruction",
+      "scope": [
+        "keyword.other.special-method.dockerfile",
+        "entity.name.tag.dockerfile",
+        "keyword.other.directive.dockerfile"
+      ],
+      "settings": { "foreground": "#c2a47b" }
+    },
+    {
+      "name": "Dockerfile — Variable",
+      "scope": ["variable.other.dockerfile"],
+      "settings": { "foreground": "#f5f5f5" }
+    },
+
+    // ─── Prisma ───────────────────────────────────────────────────────────────
+    {
+      "name": "Prisma — Model / Enum names",
+      "scope": ["entity.name.type.prisma"],
+      "settings": { "foreground": "#c2a47b" }
+    },
+    {
+      "name": "Prisma — Field attribute (@id, @default…)",
+      "scope": [
+        "entity.name.function.attribute.prisma",
+        "support.function.attribute.prisma"
+      ],
+      "settings": { "foreground": "#afa193" }
+    },
+    {
+      "name": "Prisma — Primitive type",
+      "scope": [
+        "support.type.primitive.prisma",
+        "support.type.relation.prisma",
+        "entity.name.type.primitive.prisma"
+      ],
       "settings": { "foreground": "#c2a47b" }
     },
 
     // ─── GraphQL ──────────────────────────────────────────────────────────────
     {
-      "name": "GraphQL type",
-      "scope": ["support.type.graphql"],
+      "name": "GraphQL — Type",
+      "scope": ["support.type.graphql", "entity.name.type.graphql"],
       "settings": { "foreground": "#c2a47b" }
     },
     {
-      "name": "GraphQL field",
-      "scope": ["variable.graphql"],
+      "name": "GraphQL — Field / variable",
+      "scope": ["variable.graphql", "entity.name.field.graphql"],
       "settings": { "foreground": "#f5f5f5" }
+    },
+    {
+      "name": "GraphQL — Directive",
+      "scope": ["entity.name.function.directive.graphql"],
+      "settings": { "foreground": "#afa193" }
+    },
+    {
+      "name": "GraphQL — Fragment",
+      "scope": ["entity.name.fragment.graphql"],
+      "settings": { "foreground": "#afa193" }
     },
 
     // ─── Invalid / Deprecated ────────────────────────────────────────────────
