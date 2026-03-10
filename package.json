@@ -6,13 +6,18 @@
   "publisher": "artizen",
   "engines": { "vscode": "^1.75.0" },
   "categories": ["Themes"],
-  "keywords": ["theme", "dark", "minimal", "warm", "artisan"],
+  "keywords": ["theme", "dark", "light", "minimal", "warm", "artisan"],
   "contributes": {
     "themes": [
       {
         "label": "Artizen Dark",
         "uiTheme": "vs-dark",
         "path": "./themes/artizen-dark-color-theme.json"
+      },
+      {
+        "label": "Artizen Light",
+        "uiTheme": "vs",
+        "path": "./themes/artizen-light-color-theme.json"
       }
     ]
   }
