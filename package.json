@@ -1,33 +1,45 @@
 {
-  "name": "artizen",
-  "displayName": "Artizen",
-  "description": "A minimal dark theme with warm artisan tones",
+  "name": "ochre",
+  "displayName": "Ochre",
+  "description": "A minimal theme with warm artisan tones",
   "version": "0.1.0",
-  "publisher": "artizen",
-  "engines": { "vscode": "^1.75.0" },
-  "categories": ["Themes"],
-  "keywords": ["theme", "dark", "light", "minimal", "warm", "artisan"],
+  "publisher": "ochre",
+  "engines": {
+    "vscode": "^1.75.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "dark",
+    "light",
+    "minimal",
+    "warm",
+    "artisan",
+    "ochre"
+  ],
   "contributes": {
     "themes": [
       {
-        "label": "Artizen Dark",
+        "label": "Ochre Dark",
         "uiTheme": "vs-dark",
-        "path": "./themes/artizen-dark-color-theme.json"
+        "path": "./themes/ochre-dark-color-theme.json"
       },
       {
-        "label": "Artizen Dark - Midnight",
+        "label": "Ochre Dark - Midnight",
         "uiTheme": "vs-dark",
-        "path": "./themes/artizen-dark-midnight-color-theme.json"
+        "path": "./themes/ochre-dark-midnight-color-theme.json"
       },
       {
-        "label": "Artizen Light",
+        "label": "Ochre Light",
         "uiTheme": "vs",
-        "path": "./themes/artizen-light-color-theme.json"
+        "path": "./themes/ochre-light-color-theme.json"
       },
       {
-        "label": "Artizen Light - Snow",
+        "label": "Ochre Light - Snow",
         "uiTheme": "vs",
-        "path": "./themes/artizen-light-snow-color-theme.json"
+        "path": "./themes/ochre-light-snow-color-theme.json"
       }
     ]
   }
