@@ -15,9 +15,19 @@
         "path": "./themes/artizen-dark-color-theme.json"
       },
       {
+        "label": "Artizen Dark - Midnight",
+        "uiTheme": "vs-dark",
+        "path": "./themes/artizen-dark-midnight-color-theme.json"
+      },
+      {
         "label": "Artizen Light",
         "uiTheme": "vs",
         "path": "./themes/artizen-light-color-theme.json"
+      },
+      {
+        "label": "Artizen Light - Snow",
+        "uiTheme": "vs",
+        "path": "./themes/artizen-light-snow-color-theme.json"
       }
     ]
   }
