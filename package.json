@@ -3,7 +3,7 @@
   "displayName": "Ochre",
   "description": "A minimal theme with warm artisan tones",
   "version": "0.1.0",
-  "publisher": "ochre",
+  "publisher": "ochre-crafts",
   "engines": {
     "vscode": "^1.75.0"
   },
