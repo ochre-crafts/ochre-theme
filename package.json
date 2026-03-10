@@ -4,6 +4,11 @@
   "description": "A minimal theme with warm artisan tones",
   "version": "0.1.0",
   "publisher": "ochre-crafts",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ochre-crafts/ochre"
+  },
   "engines": {
     "vscode": "^1.75.0"
   },
