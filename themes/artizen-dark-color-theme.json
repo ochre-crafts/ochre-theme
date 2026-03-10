@@ -447,19 +447,57 @@
 
     // ─── HTML ─────────────────────────────────────────────────────────────────
     {
-      "name": "HTML Tag",
-      "scope": ["entity.name.tag", "meta.tag entity.name.tag", "support.class.component"],
+      "name": "Tag punctuation < > />",
+      "scope": [
+        "punctuation.definition.tag",
+        "punctuation.definition.tag.begin",
+        "punctuation.definition.tag.end",
+        "punctuation.definition.tag.tsx",
+        "punctuation.definition.tag.jsx"
+      ],
+      "settings": { "foreground": "#525252" }
+    },
+    {
+      "name": "HTML Tag (lowercase elements)",
+      "scope": ["entity.name.tag", "meta.tag entity.name.tag"],
       "settings": { "foreground": "#9f886a" }
     },
     {
-      "name": "HTML Attribute",
+      "name": "JSX/TSX Component (PascalCase)",
+      "scope": [
+        "support.class.component",
+        "support.class.component.tsx",
+        "support.class.component.jsx"
+      ],
+      "settings": { "foreground": "#c2a47b" }
+    },
+    {
+      "name": "HTML Attribute (generic)",
       "scope": ["entity.other.attribute-name", "meta.tag entity.other.attribute-name"],
       "settings": { "foreground": "#c2a47b" }
+    },
+    {
+      "name": "JSX/TSX Prop name",
+      "scope": [
+        "entity.other.attribute-name.tsx",
+        "entity.other.attribute-name.jsx"
+      ],
+      "settings": { "foreground": "#afa193" }
     },
     {
       "name": "HTML/JSX — event handlers",
       "scope": ["entity.other.attribute-name.event"],
       "settings": { "foreground": "#afa193" }
+    },
+    {
+      "name": "JSX expression braces { }",
+      "scope": [
+        "punctuation.section.embedded.begin.tsx",
+        "punctuation.section.embedded.end.tsx",
+        "punctuation.section.embedded.begin.jsx",
+        "punctuation.section.embedded.end.jsx"
+      ],
+      "settings": { "foreground": "#737373" }
     },
     {
       "name": "DOCTYPE",
